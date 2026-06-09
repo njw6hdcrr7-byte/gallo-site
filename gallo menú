@@ -1,0 +1,64 @@
+{
+  "name": "gallo-site",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-router-dom": "7.5.1",
+    "axios": "1.8.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  }
+} import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./index.css";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>import "./App.css";
+
+function App() {
+  return (
+    <div className="App">
+      <header className="App-header">
+        <h1>Gallo Anagni</h1>
+        <p>Sito online permanente 🚀</p>
+      </header>
+    </div>
+  );
+}
+
+export default App;.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #0f0f10;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+}body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+);public/index.html<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallo Anagni</title>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
